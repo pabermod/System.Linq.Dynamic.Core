@@ -79,4 +79,6 @@ internal static class Res
     public const string UnknownIdentifier = "Unknown identifier '{0}'";
     public const string UnknownPropertyOrField = "No property or field '{0}' exists in type '{1}'";
     public const string UnterminatedStringLiteral = "Unterminated string literal";
+    public const string TypeExpected = "Type expected in generic definition";
+    public const string CommaOrGreaterThanExpected = "',' or '>' expected in generic definition";
 }
